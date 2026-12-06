@@ -18,10 +18,11 @@ O atalho com ícone aparece na Área de Trabalho e no Menu Iniciar.
 - Alertas: vaga que encerra em até 3 dias, encerrada sem aplicar, follow-up vencido, 15+ dias sem retorno e vaga repetida.
 - Dashboard com evolução mensal, funil, status, plataformas, versões do currículo, senioridade, modelo × regime e motivos.
 - Funciona sem internet e sem conta. Os dados ficam salvos só no computador de quem usa.
+- Importação de planilha (.xlsx) no formato "Recolocação Profissional", com vagas e entrevistas.
 - Atualização automática: quando sai uma versão nova, aparece um aviso no topo do programa.
 
 Requer Windows 10 ou 11 (64 bits).
 
 ## Versão atual
 
-2.0.0
+2.1.0

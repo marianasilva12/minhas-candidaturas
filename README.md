@@ -13,6 +13,7 @@ O atalho com ícone aparece na Área de Trabalho e no Menu Iniciar.
 
 ## O que o programa faz
 
+- Cole o link da vaga e o programa lê a página e preenche nome, empresa, descrição, cidade, modelo, regime, senioridade, salário e encerramento (quando o site publica esses dados).
 - Lista de vagas com prioridade, senioridade, modelo, regime, contrato, plataforma, salário, datas, status e versão do currículo.
 - Registro de entrevistas (data, hora, formato, link ou endereço, resultado e feedback).
 - Alertas: vaga que encerra em até 3 dias, encerrada sem aplicar, follow-up vencido, 15+ dias sem retorno e vaga repetida.
@@ -32,4 +33,4 @@ Nessas versões a atualização automática pode travar em "Atualizando…". Fec
 
 ## Versão atual
 
-2.7.0
+2.8.0

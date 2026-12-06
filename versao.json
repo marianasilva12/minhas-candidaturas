@@ -1,5 +1,5 @@
 {
-  "versao": "2.4.0",
+  "versao": "2.5.0",
   "arquivo": "Instalar Minhas candidaturas.zip",
-  "notas": "Corrige a atualização automática."
+  "notas": "Excluir várias vagas, lixeira (Excluir permanente) e botão para remover vagas repetidas."
 }

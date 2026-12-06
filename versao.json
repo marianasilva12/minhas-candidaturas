@@ -1,5 +1,5 @@
 {
-  "versao": "2.5.0",
+  "versao": "2.5.1",
   "arquivo": "Instalar Minhas candidaturas.zip",
-  "notas": "Excluir várias vagas, lixeira (Excluir permanente) e botão para remover vagas repetidas."
+  "notas": "O instalador fecha o programa sozinho quando ele estiver aberto."
 }

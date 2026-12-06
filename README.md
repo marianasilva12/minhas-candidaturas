@@ -1,1 +1,27 @@
-# minhas-candidaturas
+# Minhas candidaturas
+
+Programa para Windows para controlar candidaturas a vagas: da vaga encontrada ao resultado do processo.
+
+## Baixar e instalar
+
+1. Baixe o arquivo **[Instalar Minhas candidaturas.zip](https://github.com/marianasilva12/minhas-candidaturas/raw/main/Instalar%20Minhas%20candidaturas.zip)**.
+2. Clique com o botão direito no arquivo e escolha **Extrair tudo**.
+3. Clique duas vezes em **Instalar Minhas candidaturas.exe** e confirme.
+4. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo** (o programa não tem assinatura digital paga).
+
+O atalho com ícone aparece na Área de Trabalho e no Menu Iniciar.
+
+## O que o programa faz
+
+- Lista de vagas com prioridade, senioridade, modelo, regime, contrato, plataforma, salário, datas, status e versão do currículo.
+- Registro de entrevistas (data, hora, formato, link ou endereço, resultado e feedback).
+- Alertas: vaga que encerra em até 3 dias, encerrada sem aplicar, follow-up vencido, 15+ dias sem retorno e vaga repetida.
+- Dashboard com evolução mensal, funil, status, plataformas, versões do currículo, senioridade, modelo × regime e motivos.
+- Funciona sem internet e sem conta. Os dados ficam salvos só no computador de quem usa.
+- Atualização automática: quando sai uma versão nova, aparece um aviso no topo do programa.
+
+Requer Windows 10 ou 11 (64 bits).
+
+## Versão atual
+
+2.0.0

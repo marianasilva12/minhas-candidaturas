@@ -1,5 +1,5 @@
 {
-  "versao": "2.5.1",
+  "versao": "2.6.0",
   "arquivo": "Instalar Minhas candidaturas.zip",
-  "notas": "O instalador fecha o programa sozinho quando ele estiver aberto."
+  "notas": "Vagas excluídas agora ficam dentro da aba Excluir."
 }

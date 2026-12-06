@@ -19,7 +19,7 @@ O atalho com ícone aparece na Área de Trabalho e no Menu Iniciar.
 - Dashboard com evolução mensal, funil, status, plataformas, versões do currículo, senioridade, modelo × regime e motivos.
 - Funciona sem internet e sem conta. Os dados ficam salvos só no computador de quem usa.
 - Importação de planilha (.xlsx) no formato "Recolocação Profissional", com vagas e entrevistas.
-- Excluir várias vagas de uma vez, com lixeira para restaurar ou apagar de vez, e botão para remover vagas repetidas.
+- Excluir várias vagas de uma vez, com a lista de vagas excluídas na mesma aba para restaurar ou apagar de vez, e botão para remover vagas repetidas.
 - Aba Currículos: anexe suas versões do currículo (PDF ou Word) e abra direto da vaga.
 - Notificações do Windows (mesmo com o programa fechado) para vagas encerrando, follow-ups vencidos e entrevistas.
 - Atualização automática: quando sai uma versão nova, aparece um aviso no topo do programa.
@@ -32,4 +32,4 @@ Nessas versões a atualização automática pode travar em "Atualizando…". Fec
 
 ## Versão atual
 
-2.5.1
+2.6.0

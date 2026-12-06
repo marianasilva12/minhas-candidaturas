@@ -18,7 +18,8 @@ O atalho com ícone aparece na Área de Trabalho e no Menu Iniciar.
 - Registro de entrevistas (data, hora, formato, link ou endereço, resultado e feedback).
 - Alertas: vaga que encerra em até 3 dias, encerrada sem aplicar, follow-up vencido, 15+ dias sem retorno e vaga repetida.
 - Dashboard com evolução mensal, funil, status, plataformas, versões do currículo, senioridade, modelo × regime e motivos.
-- Funciona sem internet e sem conta. Os dados ficam salvos só no computador de quem usa.
+- Opcional: análise de aderência de cada vaga ao seu currículo (nota de 0 a 100, requisitos, lacunas e sugestões) com a IA do Claude, usando a sua própria chave da API da Anthropic (cobrada por uso, cerca de US$ 0,03 por análise no Sonnet). A chave fica criptografada no computador.
+- Funciona sem internet e sem conta (a IA é opcional). Os dados ficam salvos só no computador de quem usa.
 - Importação de planilha (.xlsx) no formato "Recolocação Profissional", com vagas e entrevistas.
 - Excluir várias vagas de uma vez, com a lista de vagas excluídas na mesma aba para restaurar ou apagar de vez, e botão para remover vagas repetidas.
 - Aba Currículos: anexe suas versões do currículo (PDF ou Word) e abra direto da vaga.
@@ -33,4 +34,4 @@ Nessas versões a atualização automática pode travar em "Atualizando…". Fec
 
 ## Versão atual
 
-2.8.0
+2.9.0

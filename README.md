@@ -19,6 +19,7 @@ O atalho com ícone aparece na Área de Trabalho e no Menu Iniciar.
 - Dashboard com evolução mensal, funil, status, plataformas, versões do currículo, senioridade, modelo × regime e motivos.
 - Funciona sem internet e sem conta. Os dados ficam salvos só no computador de quem usa.
 - Importação de planilha (.xlsx) no formato "Recolocação Profissional", com vagas e entrevistas.
+- Aba Currículos: anexe suas versões do currículo (PDF ou Word) e abra direto da vaga.
 - Notificações do Windows (mesmo com o programa fechado) para vagas encerrando, follow-ups vencidos e entrevistas.
 - Atualização automática: quando sai uma versão nova, aparece um aviso no topo do programa.
 
@@ -26,4 +27,4 @@ Requer Windows 10 ou 11 (64 bits).
 
 ## Versão atual
 
-2.2.0
+2.3.0

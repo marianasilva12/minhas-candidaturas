@@ -25,6 +25,10 @@ O atalho com ícone aparece na Área de Trabalho e no Menu Iniciar.
 
 Requer Windows 10 ou 11 (64 bits).
 
+## Se a atualização travar (versões 2.0.0 a 2.3.0)
+
+Nessas versões a atualização automática pode travar em "Atualizando…". Feche o programa, baixe o instalador acima e instale por cima: as vagas são mantidas. A partir da 2.4.0 a atualização automática funciona normalmente.
+
 ## Versão atual
 
-2.3.0
+2.4.0

@@ -34,4 +34,4 @@ Nessas versões a atualização automática pode travar em "Atualizando…". Fec
 
 ## Versão atual
 
-2.9.0
+2.10.0

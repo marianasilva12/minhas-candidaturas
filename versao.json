@@ -1,5 +1,5 @@
 {
-  "versao": "2.9.0",
+  "versao": "2.10.0",
   "arquivo": "Instalar Minhas candidaturas.zip",
-  "notas": "Análise de aderência ao currículo com a IA do Claude (precisa de uma chave da API)."
+  "notas": "Cole a descrição da vaga e o programa preenche empresa, nome da vaga, cidade, modelo, regime, contrato e plataforma sozinho."
 }
